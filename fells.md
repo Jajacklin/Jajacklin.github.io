@@ -13,7 +13,7 @@
 
 ![Map of Lake District National Park showing mountain peaks by size and color, with terrain, lakes, and rivers highlighted.](images/lakedistrictfells.png) 
 
-*Interactive version, live as of [December 2026]: [public link]* 
+*Interactive version, live as of [November 2026]: [public link]* 
 
 ## The question 
 [Where are the tallest and most prominent mountains in the United Kingdom's Lake District?] 
