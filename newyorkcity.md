@@ -1,6 +1,6 @@
 [Home](index.html) | [About](about.html) | [Resume](resume.html) | 
-[Kilauea](kilauea.html) | [Ozone](ozone.html) | 
-[Habitat](habitat.html) | [Wildfire](wildfire.html) --- --5-- 
+[Redlining](redlining.html) | [NewYorkCity](newyorkcity.html) | 
+[Fells](fells.html) | [Pharmacy](pharmacy.html) 
 # [Map title: what it shows, not "Lab 7"] 
 **Tools:** [ArcGIS Pro, ArcGIS Online, QGIS, Excel] 
 **Completed:** [Month Year] 
