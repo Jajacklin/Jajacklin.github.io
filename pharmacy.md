@@ -1,7 +1,7 @@
 [Home](index.html) | [About](about.html) | [Resume](resume.html) | 
 [Redlining](redlining.html) | [NewYorkCity](newyorkcity.html) | 
 [Fells](fells.html) | [Pharmacy](pharmacy.html) 
-# [Vermont Pharmacy: XXXX] 
+# [Vermont Pharmacy: Community Access] 
 **Tools:** [ArcGIS Pro, ArcGIS Online, QGIS, Excel] 
 **Completed:** [Month Year] 
 ![Description of the map for screen readers](images/yourfile.png) 
