@@ -31,6 +31,8 @@
 [This map shows where the mountains are and how prominent they are, but it does not explain why they are located there or provide details about the surrounding landscape, trails, or changes over time.] 
 
 ## What I would do differently 
-[If I did this project again, I would add more geographic features, such as trails, to provide additional context and make the map more informative.]  --- 
+[If I did this project again, I would add more geographic features, such as trails, to provide additional context and make the map more informative.]  
+
+--- 
 
 [Back to all projects](index.html)
