@@ -1,6 +1,6 @@
 [Home](index.html) | [About](about.html) | [Resume](resume.html) | 
-[Kilauea](kilauea.html) | [Ozone](ozone.html) | 
-[Habitat](habitat.html) | [Wildfire](wildfire.html) --- 
+[Redlining](redlining.html) | [NewYorkCity](newyorkcity.html) | 
+[Fells](fells.html) | [Pharmacy](pharmacy.html) 
 # [Your Name] 
 [One sentence: what you do and what you are working toward.] --- 
 ## Projects 
