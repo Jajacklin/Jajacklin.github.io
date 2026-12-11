@@ -12,7 +12,7 @@ As I continue to develop my technical, leadership, and analytical skills, my goa
 
 Thank you for visiting my portfolio. I am always interested in learning new skills and exploring opportunities in GIS, transportation planning, fiscal analysis, and business intelligence.
 
-**Email:** jamiejacklin@email.com
+**Email:** jamiehediger@email.com
 
 ---
 
