@@ -6,7 +6,7 @@
 --- 
 
 
-# Vermont Pharmacy: Community Access
+# Vermont Pharmacies: Community Access
 
 **Tools:** ArcGIS Online
 **Completed:** December 2026 
