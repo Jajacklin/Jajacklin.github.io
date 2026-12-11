@@ -8,7 +8,7 @@
 
 # Lake District Fells: Highlighting the Peaks 
 
-**Tools:** ArcGIS Online 
+**Tools:** ArcGIS Online, Excel CSV 
 **Completed:** November 2026
 
 ![Map of Lake District National Park showing mountain peaks by size and color, with terrain, lakes, and rivers highlighted.](images/lakedistrictfells.png) 
