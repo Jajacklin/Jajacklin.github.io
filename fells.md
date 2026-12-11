@@ -6,7 +6,7 @@
 ---
 
 
-# Lake District Fells: Highlighting Features
+# Lake District Fells: Highlighting the Peaks 
 
 **Tools:** ArcGIS Online 
 **Completed:** November 2026
