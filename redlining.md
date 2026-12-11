@@ -19,5 +19,9 @@ them in. Someone with ArcGIS Pro open should be able to follow this.]
 [What this map cannot tell the reader. Every map has one.] 
 ## What I would do differently 
 [One thing. Better data, a different method, a question you would 
-ask instead. This is not an apology, it is what revision looks like.] --- 
+ask instead. This is not an apology, it is what revision looks like.]
+
+---
+
+
 [Back to all projects](index.html)
