@@ -1,16 +1,16 @@
-[Home](index.html) | [About](about.html) | [Resume](resume.html) | 
-[Redlining](redlining.html) | [NewYorkCity](newyorkcity.html) | 
-[Fells](fells.html) | [Pharmacy](pharmacy.html) 
+Home | About | Resume | Redlining | NewYorkCity | Fells | Pharmacy
 
----
+# About Me
 
-## About Me
+Hello! My name is Jamie Jacklin, and I am studying Geographic Information Systems (GIS). Through my coursework and projects, I have gained experience with ArcGIS, spatial analysis, data visualization, and web mapping. I enjoy using data to understand geographic patterns and communicate information through maps and visualizations. As a lifelong learner, I am always looking for ways to improve my GIS and ArcGIS skills.
 
-Hello! My name is Jamie Jacklin, and I am studying Geographic Information Systems (GIS). Through my coursework and projects, I have developed skills in ArcGIS, spatial analysis, data visualization, and web mapping. I enjoy using data to better understand geographic patterns and communicate information through maps and interactive visualizations.
-I am interested in pursuing a career in GIS and data analysis, with interests in spatial analysis, transportation planning, and business intelligence. I enjoy using GIS alongside tools such as Power BI to support data-driven decision-making and help organizations better understand projects, resources, and planning priorities. As I continue to develop my technical and leadership skills, I hope to take on roles that allow me to guide projects and eventually lead teams of GIS and Financial Analysts.
-My portfolio highlights projects that demonstrate my experience with ArcGIS Online, ArcGIS Pro, and data analysis. Through these projects, I have strengthened my problem-solving skills and gained experience applying GIS techniques to real-world challenges. Each project reflects my interest in using technology and data to support planning and informed decision-making.
+My interests include GIS, transportation planning, fiscal analysis, and business intelligence. I use GIS, Power BI, and Oracle PeopleSoft to better understand projects, budgets, and resource needs. I am especially interested in showing how survey data can add value throughout the transportation planning and project management process.
 
-Thank you for visiting my portfolio. I am always interested in learning new skills and exploring opportunities in GIS, data analysis, and business intelligence.
+My portfolio includes projects that demonstrate my experience with ArcGIS Online, ArcGIS Pro, and data analysis. Through these projects, I have strengthened my problem-solving skills and learned how GIS can be used to support planning and decision-making.
+
+As I continue to develop my technical, leadership, and analytical skills, my goal is to support transportation leadership through planning, project coordination, fiscal analysis, and data-driven recommendations. In the future, I hope to take on leadership roles where I can guide projects and manage teams of GIS and Financial Analysts.
+
+Thank you for visiting my portfolio. I am always interested in learning new skills and exploring opportunities in GIS, transportation planning, fiscal analysis, and business intelligence.
 
 **Email:** jamiejacklin@email.com
 
