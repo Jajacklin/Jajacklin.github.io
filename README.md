@@ -12,7 +12,6 @@ I am interested in pursuing a career in GIS and data analysis, with interests in
 My portfolio highlights projects that demonstrate my experience with ArcGIS Online, ArcGIS Pro, and data analysis. Through these projects, I have strengthened my problem-solving skills and gained experience applying GIS techniques to real-world challenges. Each project reflects my interest in using technology and data to support planning and informed decision-making.
 Thank you for visiting my portfolio. I am always interested in learning new skills and exploring opportunities in GIS, data analysis, and business intelligence.
 
-**Email:** jamiejacklin@email.com
 
 Thank you for visiting my portfolio. I am always interested in learning new skills and exploring opportunities in GIS, data analysis, and business intelligence.
 
