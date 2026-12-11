@@ -25,7 +25,7 @@
 [I reviewed the CSV file, imported it into ArcGIS Online, and created a feature layer in Map Viewer. After formatting the data, I updated the symbology, limited the data range, and changed the basemap to improve the map's readability and focus.] 
   
 ## A design choice I made and why 
-[A design choice I made was changing the mountain symbols to triangles. I chose this symbol because it is commonly associated with mountain peaks, making the map easier to understand at a glance.
+[A design choice I made was changing the mountain symbols to triangles. I chose this symbol because it is commonly associated with mountain peaks, making the map easier to understand at a glance.]
 
 ## A limitation of this map 
 [This map shows where the mountains are and how prominent they are, but it does not explain why they are located there or provide details about the surrounding landscape, trails, or changes over time.] 
