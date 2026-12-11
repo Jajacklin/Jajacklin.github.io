@@ -6,7 +6,7 @@
 ---
 
 
-# Lake District Fells: Highlighting the Peaks 
+# Lake District Fells: Elevation and Prominence Mapping
 
 **Tools:** ArcGIS Online, Excel CSV 
 **Completed:** November 2026
