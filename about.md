@@ -1,4 +1,6 @@
-Home | About | Resume | Redlining | NewYorkCity | Fells | Pharmacy
+[Home](index.html) | [About](about.html) | [Resume](resume.html) | 
+[Redlining](redlining.html) | [NewYorkCity](newyorkcity.html) | 
+[Fells](fells.html) | [Pharmacy](pharmacy.html)
 
 # About Me
 
@@ -13,6 +15,3 @@ As I continue to develop my technical, leadership, and analytical skills, my goa
 Thank you for visiting my portfolio. I am always interested in learning new skills and exploring opportunities in GIS, transportation planning, fiscal analysis, and business intelligence.
 
 **Email:** jamiehediger@email.com
-
----
-
