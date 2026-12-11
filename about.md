@@ -4,14 +4,17 @@
 
 # About Me
 
-Hello! My name is Jamie Jacklin, and I am studying Geographic Information Systems (GIS). Through my coursework and projects, I have gained experience with ArcGIS, spatial analysis, data visualization, and web mapping. I enjoy using data to understand geographic patterns and communicate information through maps and visualizations. As a lifelong learner, I am always looking for ways to improve my GIS and ArcGIS skills.
+Hello! My name is Jamie Jacklin, and I am a Geographic Information Systems (GIS) student with a passion for transportation planning and fiscal analysis. I currently serve as an Administrative Services Supervisor with the County of Riverside Transportation Department, Survey Division, where I support operational, financial, and administrative functions that help deliver transportation projects and services.
 
-My interests include GIS, transportation planning, fiscal analysis, and business intelligence. I use GIS, Power BI, and Oracle PeopleSoft to better understand projects, budgets, and resource needs. I am especially interested in showing how survey data can add value throughout the transportation planning and project management process.
+Through coursework and work experience, I have developed skills with ArcGIS Online, ArcGIS Pro, spatial analysis, data visualization, and web mapping. I enjoy using data to uncover geographic patterns and communicate insights through maps, dashboards, and visualizations that support informed decision-making.
 
-My portfolio includes projects that demonstrate my experience with ArcGIS Online, ArcGIS Pro, and data analysis. Through these projects, I have strengthened my problem-solving skills and learned how GIS can be used to support planning and decision-making.
+My interests extend beyond GIS into budgeting, project management, and data analytics. By using tools such as Power BI, Oracle PeopleSoft, and GIS, I explore how spatial, financial, and operational data can work together to improve planning and organizational efficiency. I am particularly interested in demonstrating how survey and location-based data can add value throughout the transportation planning and deliverables.
 
-As I continue to develop my technical, leadership, and analytical skills, my goal is to support transportation leadership through planning, project coordination, fiscal analysis, and data-driven recommendations. In the future, I hope to take on leadership roles where I can guide projects and manage teams of GIS and Financial Analysts.
+This portfolio showcases projects that highlight my skills in GIS, spatial analysis, and data visualization. Each project reflects my commitment to continuous learning and my ability to transform data into meaningful information.
+As I continue to strengthen my technical, analytical, and leadership skills, my goal is to support transportation organizations through planning, project coordination, fiscal analysis, and data-driven recommendations. In the future, I hope to refine my leadership and analytical skills to help guide projects, improve processes, and support teams of Surveying and Engineering professionals.
 
-Thank you for visiting my portfolio. I am always interested in learning new skills and exploring opportunities in GIS, transportation planning, fiscal analysis, and business intelligence.
+Thank you for visiting my portfolio. I am always eager to learn new skills and explore opportunities in GIS, transportation planning, fiscal analysis, and business intelligence.
 
 **Email:** jamiehediger@email.com
+
+---
