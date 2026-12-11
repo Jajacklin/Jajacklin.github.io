@@ -1,8 +1,13 @@
 [Home](index.html) | [About](about.html) | [Resume](resume.html) | 
 [Redlining](redlining.html) | [NewYorkCity](newyorkcity.html) | 
 [Fells](fells.html) | [Pharmacy](pharmacy.html) 
-# [Covid19 Case Rates: 2020 New York City by Zip Code] 
-**Tools:** [ArcGIS Pro, ArcGIS Online, QGIS, Excel] 
+
+---
+
+
+# Covid19 Case Rates: 2020 New York City by Zip Code
+
+**Tools:** [ArcGIS Pro, ArcGIS Online and Excel
 **Completed:** [Month Year] 
 ![Description of the map for screen readers](images/yourfile.png) 
 *Interactive version, live as of [Month Year]: [public link]* 
