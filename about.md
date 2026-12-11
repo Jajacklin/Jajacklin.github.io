@@ -1,7 +1,8 @@
-[Home](index.html) | [About](about.html) | [Resume](resume.html) | 
-[Redlining](redlining.html) | [NewYorkCity](newyorkcity.html) | 
-[Fells](fells.html) | [Pharmacy](pharmacy.html) 
+Hello! My name is Jamie Jacklin, and I am studying Geographic Information Systems (GIS). Through my coursework and projects, I have developed skills in ArcGIS, spatial analysis, data visualization, and web mapping. I enjoy working with data to better understand geographic patterns and communicate information through maps and interactive visualizations.
+I am interested in pursuing a career as a GIS Analyst or GIS and Financial Analyst. My interests include spatial analysis, transportation planning, business intelligence, and using GIS alongside tools such as Power BI to support data-driven decision-making. I enjoy finding ways to combine geographic and financial data to help organizations better understand projects, resources, and planning priorities.
 
-Aspiring GIS and Financial Analyst with experience using ArcGIS and Power BI to transform complex transportation project data into meaningful, data-driven insights. Skilled in spatial analysis, data visualization, dashboard development, and project budgeting, with a strong ability to connect geographic and financial information to support decision-making. Experienced in creating interactive maps and reports for Transportation Department Survey Division projects, enabling stakeholders to visualize project locations, funding allocations, and resource distribution for upcoming fiscal year planning.
-Passionate about leveraging GIS technology and business intelligence tools to improve operational efficiency, support strategic investments, and communicate technical information to diverse audiences. Strong analytical, problem-solving, and attention-to-detail skills, with a commitment to using data to identify trends, evaluate priorities, and support informed planning decisions. Seeking an opportunity to apply my background in GIS, data analysis, and financial reporting to contribute to effective project management and organizational success.
-Through this project, I gained valuable experience combining GIS and business intelligence tools to transform complex datasets into clear, actionable insights that support transportation planning and fiscal year project management
+My portfolio highlights projects that demonstrate my experience with ArcGIS Online, ArcGIS Pro, and data analysis. These projects have helped me strengthen my problem-solving skills and gain experience applying GIS techniques to real-world questions.
+Thank you for visiting my portfolio. I am always interested in learning new skills and exploring opportunities in GIS, data analysis, and business intelligence.
+
+Email: JamieHediger@aol.com
+
