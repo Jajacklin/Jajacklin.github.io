@@ -11,7 +11,7 @@
 **Tools:** ArcGIS Online, Excel CSV 
 **Completed:** November 2026
 
-![ Map of Lake District National Park showing mountain peaks by size and color, with terrain, lakes, and rivers highlighted.](images/Prominent Fells.png)
+![ Map of Lake District National Park showing mountain peaks by size and color, with terrain, lakes, and rivers highlighted.](images/Prominentfells.png)
 
 *Interactive version, live as of [November 2026]: [https://arcg.is/1fvOm91]* 
 
