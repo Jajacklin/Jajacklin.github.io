@@ -1,6 +1,7 @@
 [Download as PDF](Jamiejacklin-resume.pdf) 
 
-Jamie Hediger Jacklin 
+##Jamie Hediger Jacklin 
+
 jamiehediger@aol.com 
 
 Administrative Services Supervisor with 24+ years of experience in fiscal leadership seeking to manage complex 
