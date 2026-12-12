@@ -13,7 +13,8 @@
 ![COVID19 case rates by ZIP code in New York City, 2020.  Darker colors indicate higher case rates, lighter colors indicate lower rates.](images/Newyorkcity.png) 
 
 
-*Interactive version, live as of September 2026 Year: https://rccgis24.maps.arcgis.com/apps/instant/basic/index.html?appid=c6fe4be3061d4b74a3d4095529b9cbb8* 
+*Interactive version, live as of September 2026: 
+https://rccgis24.maps.arcgis.com/apps/instant/basic/index.html?appid=c6fe4be3061d4b74a3d4095529b9cbb8* 
 
 ## The question 
 This map displays the spatial distribution of COVID19 case rates in New York City, New York in 2020.
