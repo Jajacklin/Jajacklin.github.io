@@ -29,4 +29,5 @@ This map cannot tell the reader whether historical redlining directly caused pre
 ## What I would do differently 
 If I were revising this project, I would include additional socioeconomic variables, such as median household income, to better understand how historical redlining relates to present-day neighborhood conditions.
 
- --- [Back to all projects](index.html)
+ --- 
+ [Back to all projects](index.html)
