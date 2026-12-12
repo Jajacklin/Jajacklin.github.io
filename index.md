@@ -4,10 +4,10 @@
 
 --- 
 ## Projects 
-### [Redlining Atlanta](project-redlining.html) 
+### [Redlining Atlanta](index-redlining.html) 
 This map uses ArcGIS Pro to combine historic redlining maps with current demographic data, showing how present-day neighborhood conditions vary across Atlanta's former HOLC redlining grades.
 
-### [Covid19 Case Rates](project-newyorkcity.html) 
+### [Covid19 Case Rates](index-newyorkcity.html) 
 This map uses ArcGIS Pro and ArcGIS Online to visualize and compare COVID-19 case rates across New York City Zip codes in 2020, highlighting areas with higher and lower infection rates.
 
 ### [Lake District Fells](project-fells.html) 
