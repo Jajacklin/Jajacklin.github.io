@@ -36,4 +36,4 @@ This map shows the geographic distribution of COVID-19 case rates, but it does n
 If I were to revise this map, I would add socioeconomic data such as income or household characteristics to compare with COVID-19 case rates. This could help provide more context for why some ZIP codes experienced higher rates than others and allow for a deeper analysis of the factors influencing the spread of COVID-19.
 
 --- 
-[Back to all projects](index.html)
+[Back to all projects](index.md)
