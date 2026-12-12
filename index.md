@@ -4,7 +4,7 @@
 
 --- 
 ## Projects 
-### [Redlining Atlanta](project-redlining.md) 
+### [Redlining Atlanta](project-redlining.html) 
 This map uses ArcGIS Pro to combine historic redlining maps with current demographic data, showing how present-day neighborhood conditions vary across Atlanta's former HOLC redlining grades.
 
 ### [Covid19 Case Rates](index-newyorkcity.html) 
