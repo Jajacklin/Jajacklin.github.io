@@ -5,13 +5,16 @@
 --- 
 ## Projects 
 ### [Redlining Atlanta](project-redlining].html) 
-[One sentence on what this map shows and what you used.] 
+[This map uses ArcGIS Pro to combine historic redlining maps with current demographic data, showing how present-day neighborhood conditions vary across Atlanta's former HOLC redlining grades.] 
+
 ### [Covid19 Case Rates](project-newyorkcity.html) 
-[One sentence on what this map shows and what you used.] 
+[This map uses ArcGIS Pro and ArcGIS Online to visualize and compare COVID-19 case rates across New York City Zip codes in 2020, highlighting areas with higher and lower infection rates.] 
+
 ### [Lake District Fells](project-fells.html) 
-[One sentence.] 
+[This map uses ArcGIS Online and CSV data from the Database of British and Irish Hills to visualize the location, elevation, and prominence of mountain peaks in the United Kingdom's Lake District.] 
+
 ### [Community Health Access in Vermont](project-pharmacy.html) 
-[One sentence.] 
+[This map uses ArcGIS Online to analyze how the July 2023 Vermont floods affected pharmacy access by comparing healthcare accessibility under normal conditions and road closure scenarios.] 
  
 --- 
 [More about me](about.html) | [Resume](resume.html) | 
