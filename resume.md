@@ -1,6 +1,7 @@
-[Home](index.html) | [About](about.html) | [Resume](resume.html) | 
-[Redlining](redlining.html) | [NewYorkCity](newyorkcity.html) | 
-[Fells](fells.html) | [Pharmacy](pharmacy.html)
+[Home](index.md) | [About](about.md) | [Resume](resume.md) | 
+[Redlining](redlining.md) | [NewYorkCity](newyorkcity.md) | 
+[Fells](fells.md) | [Pharmacy](pharmacy.md) 
+
 
 ---
 [Download as PDF](Jamiejacklin-resume.pdf) 
