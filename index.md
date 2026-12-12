@@ -17,7 +17,7 @@ This map uses ArcGIS Online and CSV data from the Database of British and Irish 
 This map uses ArcGIS Online to analyze how the July 2023 Vermont floods affected pharmacy access by comparing healthcare accessibility under normal conditions and road closure scenarios.
  
 --- 
-[More about me](about.html) | [Resume](resume.html) | 
+[More about me](about.md) | [Resume](resume.md) | 
 [Email](mailto:you@example.com) 
 Please explore my portfolio to learn more about my experience, skills, and GIS projects.
 
