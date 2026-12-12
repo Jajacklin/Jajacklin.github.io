@@ -59,7 +59,8 @@ receivable, and revenue operations.
 
 Skills 
 Type 96 words per minute • Proficient with PeopleSoft Financials and Microsoft Office Suite • Team player • 
-Excellent time management skills • Conflict management • Asset management • Data analytics  
+Excellent time management skills • Conflict management • Asset management • Data analytics 
+
 Education 
 JUNE 2018 
 Associate of Arts | Riverside City College | Riverside, California 
