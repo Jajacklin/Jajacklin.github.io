@@ -8,7 +8,8 @@
 **Tools:** ArcGIS Pro 
 **Completed:** September 2026
 
-Combined map of Atlanta, Georgia showing neighborhoods symbolized by redlining grade.  (images/RedliningAtlanta.png) 
+![Combined map of Atlanta Georgia showing neighborhoods symbolized by redlining grade](images/RedliningAtlanta.png) 
+
 
 ## The question 
 How do modern conditions differ across Atlanta’s historic redlining grades?
