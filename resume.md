@@ -1,10 +1,12 @@
 Jamie Hediger Jacklin 
 jamiehediger@aol.com 
+
 Administrative Services Supervisor with 24+ years of experience in fiscal leadership seeking to manage complex 
 departmental accounting, internal and external auditing, budgeting, and financial reporting systems. Proven 
 experience supervising staff, strengthening internal controls, modernizing fiscal processes, developing contract 
 specifications and RFPs, team building, and coordinating fiscal operations with the Auditor-Controller to ensure 
 accuracy, compliance, and strategic alignment with organizational goals. 
+
 Experience 
 APRIL 2024 – PRESENT 
 Administrative Services Supervisor | County of Riverside – Transportation, Survey Division | Riverside, California 
@@ -22,6 +24,7 @@ trained, and evaluated staff; supported Deposit-Based and Flat-Fee case work; co
 workers; onboarded employees aligned with agency objectives; and managed record retention schedules. 
 Achieved a 40-point reduction in overhead through process optimization and workflow improvements, 
 strengthened internal controls, and increased operational efficiency. 
+
 JANUARY 2022 – MARCH 2024 
 Administrative Services Analyst II | County of Riverside – Department of Public Health, Immunization | 
 Riverside, California 
@@ -35,6 +38,7 @@ strengthen contract and grant administration through effective facilitation of n
 sole-source requests. I enhanced cross-functional collaboration, deliver monthly executive-level presentations on 
 financial and operational performance, and maintain procedural documentation while supporting internal and 
 external audits to reinforce organizational compliance and transparency. 
+
 APRIL 2008 – JANUARY 2022 
 Accounting Technician II | County of Riverside – Department of Public Health, Finance and Business & Auditor 
 Controller, Central Payroll | Riverside, California 
@@ -49,6 +53,7 @@ processing, including direct deposit requests and repayment calculations, and en
 Additionally, I reconciled financial statements, prepared monthly and quarterly grant billings, interpreted 
 regulatory requirements, and supported accountants in resolving complex issues across payroll, accounts 
 receivable, and revenue operations. 
+
 Skills 
 Type 96 words per minute • Proficient with PeopleSoft Financials and Microsoft Office Suite • Team player • 
 Excellent time management skills • Conflict management • Asset management • Data analytics  
