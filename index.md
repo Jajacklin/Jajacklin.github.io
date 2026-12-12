@@ -18,6 +18,3 @@
 [Email](mailto:you@example.com) 
 Please explore my portfolio to learn more about my experience, skills, and GIS projects.
 
-[More about me](about.html) | [Resume](resume.html) | 
-[Email](mailto:you@JamieHediger@aol.com)
-
