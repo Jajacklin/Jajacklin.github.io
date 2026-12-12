@@ -35,4 +35,4 @@ If I were to revise this map, I would use actual pharmacy staffing data instead 
 
 ---
 
-[Back to all projects](index.html)
+[Back to all projects](index.md)
